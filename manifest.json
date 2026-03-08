@@ -1,0 +1,16 @@
+{
+  "name": "Backgammon Chess: Battle Edition",
+  "short_name": "ChessBattle",
+  "description": "A strategic fusion of Backgammon and Chess.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#030712",
+  "theme_color": "#fbbf24",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3655/3655554.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
